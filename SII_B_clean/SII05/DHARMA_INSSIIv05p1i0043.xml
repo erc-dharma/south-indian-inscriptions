@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_SQF.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>SII 5.43: original edition by H. Krishna Sastri</title>
+                <title type="alt">No. 43. (A.R. No. 467 of 1893). ON A PILLAR LYING IN THE SAME TEMPLE.</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder>
+            </titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSSIIv05p1i0043.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>as per external metadata</repository>
+                    </msIdentifier>
+                    <msContents>
+                        <summary/>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2026-11-20" status="draft">Further conversion of digital encoding to DHARMA encoding scheme according to EGD (Encoding Guide for Diplomatic Editions)</change>
+            <change who="part:mime" when="2026-09-29" status="draft">Conversion of digital encoding to DHARMA encoding scheme according to EGD (Encoding Guide for Diplomatic Editions)</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition">
+                
+                <div type="textpart" n="A" xml:lang="san-Latn" rendition="class:telugu maturity:vernacular">
+                    
+                    <p>
+                        <lb n="A1"/>lamahīpālanaṁdda
+                        <lb n="A2" break="no"/>nō lōkacaṁdanaḥ <g ref="sym:bar" type="punctuation">.</g> kumā<unclear>ra</unclear>
+                        <lb n="A3" break="no"/>giribhūpālō jīyādā
+                        <lb n="A4" break="no"/>caṁdratārakaṁ <g ref="sym:doubleBar" type="punctuation">.</g> <supplied reason="omitted">1</supplied> kōṭayanṛ
+                        <lb n="A5" break="no"/> <gap reason="lost" quantity="1" unit="character"/> <unclear>ra</unclear> naptā perumāṇḍi mahīśa
+                        <lb n="A6" break="no"/>mauḷimaṇipautraḥ <g ref="sym:bar" type="punctuation">.</g> doḍḍayana
+                        <lb n="A7" break="no"/>rapatitanayō jīyādallā
+                        <lb n="A8" break="no"/>ḍabhūpatissuciraṁ <g ref="sym:doubleBar" type="punctuation">.</g> <supplied reason="omitted">2</supplied> <gap reason="lost" quantity="1" unit="character"/> 
+                        <lb n="A9"/><gap reason="lost" quantity="9" unit="character"/> 
+                        <lb n="A10"/><gap reason="lost" quantity="9" unit="character"/> 
+                        <lb n="A11"/><gap reason="lost" quantity="3" unit="character"/> bhavadbhiḥ <g ref="sym:bar" type="punctuation">.</g> sarvvānē
+                        <lb n="A12" break="no"/>tān bhāvinaḥ pārthivēṁ
+                        <lb n="A13" break="no"/>drānbhūyō bhūyō yā
+                        <lb n="A14" break="no"/>catē rāmacaṁdraḥ <g ref="sym:bar" type="punctuation">.</g> ma
+                        <lb n="A15" break="no"/> <gap reason="lost" quantity="5" unit="character"/> 
+                    </p>
+                </div>
+                
+                <div type="textpart" n="B" xml:lang="san-Latn" rendition="class:telugu maturity:vernacular">
+                    <head>Part B: on another face</head>                    
+                    
+                    <p>
+                        <lb n="B1"/>dharmārthakāmāniva doḍḍa
+                        <lb n="B2"/>bhūpatēścennāṁbikāsū<unclear>ta ku</unclear>
+                        <lb n="B3" break="no"/>māravaryān <g ref="sym:bar" type="punctuation">.</g> prōlādhipa<unclear>ṁ</unclear> <unclear>do</unclear>
+                        <lb n="B4" break="no"/>ḍaya bhūmipālama <gap reason="lost" quantity="2" unit="character"/> 
+                        <lb n="B5"/>bhūpālamathōguṇāḍhyaṁ <g ref="sym:doubleBar" type="punctuation">.</g>
+                        <lb n="B6"/>prōlakṣītī <gap reason="lost" quantity="1" unit="character"/> gomāragi<unclear>ryā</unclear>
+                        <lb n="B7" break="no"/><unclear>khya</unclear> bhūmī <gap reason="lost" quantity="3" unit="character"/> dāna <gap reason="lost" quantity="1" unit="character"/> 
+                        <lb n="B8"/>śāsapu <gap reason="lost" quantity="6" unit="character"/> 
+                        <lb n="B9-32"/><gap reason="lost"/>
+                    </p>
+                </div>
+                
+                <div type="textpart" n="C" xml:lang="tel-Latn" rendition="class:telugu maturity:vernacular">
+                    <head>Part C: on another face</head>
+                    
+                    <p>
+                        <lb n="C1"/><gap reason="lost" quantity="6" unit="character"/> <unclear>cāḷu</unclear>kyabhī
+                        <lb n="C2" break="no"/>mē <gap reason="lost" quantity="6" unit="character"/> varaku
+                        <lb n="C3" break="no"/>ṁ jelliḍi <gap reason="lost" quantity="5" unit="character"/> yamu
+                        <lb n="C4" break="no"/>nnu A <gap reason="lost" quantity="5" unit="character"/> Aṁttava
+                        <lb n="C5" break="no"/>ṭṭu dhāra<unclear>pōsi</unclear> <unclear>sarvva</unclear>mānyamugā
+                        <lb n="C6" break="no"/>nu bhīmēśvaradēvarakē yicciri Aṣṭai
+                        <lb n="C7" break="no"/>śvaryyālunnu nidhinikṣēpajala
+                        <lb n="C8" break="no"/>pāṣāṇatējasvāmyasahitamu
+                        <lb n="C9" break="no"/>gānu dēvabrāhmalakē celliṁci Ī dha
+                        <lb n="C10" break="no"/>rmmamu paripāliṁcinavāru vaṁ
+                        <lb n="C11" break="no"/>śābhivṛddhirājyābhivṛddhi Āyu
+                        <lb n="C12" break="no"/>ṣyābhivṛddhi Ācaṁdrārkkamai braduku
+                        <lb n="C13" break="no"/>vāru ceṁganāṁṭisthalamulō sa
+                        <lb n="C14" break="no"/>maṟṟapūṁḍi ṟāla gani cāḷu
+                        <lb n="C15" break="no"/>kyabhīṁvvarapu bhīmēśvaradēva<unclear>ra</unclear>
+                        <lb n="C16" break="no"/>laku nagarugaṭṭanu dhāravōsi yi
+                        <lb n="C17" break="no"/>stimi <supplied reason="undefined"><g ref="sym:doubleBar" type="punctuation">.</g></supplied>
+                    </p>
+                </div>
+                
+            </div>
+            
+            <div type="apparatus">
+                
+            </div>
+            
+            <div type="commentary">
+                <p>The pillar is much worn out and the writing highly damaged. This face and the two following (with lines of each numbered separately) might form one connected record. The fourth face contains a dated record.</p>
+                <div type="textpart" n="A">
+                    <p n="15">Nothing further of this record is seen on the impression.</p>
+                </div>
+                <div type="textpart" n="B">
+                    <head>Part B: on another face</head>
+                    <p>The symbols of the sun and the crescent are carved at the top.</p>
+                    <p n="9-32">Here and there at the beginning of these 24 lines are seen a few stray syllables. They mention Allāḍa once or twice and Vīrabhadra.</p>
+                </div>
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Digital edition of SII 5.43 by <bibl><ptr target="bib:KrishnaSastri1925_01"/></bibl> converted to DHARMA conventions by Emmanuel Francis.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="SII">
+                        <ptr target="bib:KrishnaSastri1925_01"/>
+                        <citedRange unit="page">16-17</citedRange>
+                        <citedRange unit="item">43</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">
+                    
+                    <bibl/>
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
+</TEI>
