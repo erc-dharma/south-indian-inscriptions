@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_SQF.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>SII 5.407: original edition by H. Krishna Sastri</title>
+                <title type="alt">No. 407. (A.R. No. 118 of 1894). ON THE OUTSIDE OF THE EAST WALL OF THE THIRD PRAKARA OF THE NELLIYAPPAR TEMPLE AT TINNEVELLY, TINNEVELLY TALUK AND DISTRICT.</title>
+                <respStmt>
+                    <resp key="creator">author of digital edition</resp>
+                    <persName ref="part:emfr">
+                        <forename>Emmanuel</forename>
+                        <surname>Francis</surname>
+                    </persName>
+                </respStmt>
+                <funder>European Research Council (ERC), grant agreement no 809994</funder>
+            </titleStmt>
+            <publicationStmt>
+                <authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+                <pubPlace>Paris, CEIAS</pubPlace>
+                <idno type="filename">DHARMA_INSSIIv05p1i0407.xml</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
+                </availability>
+                <date from="2019" to="2026">2019-2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>as per external metadata</repository>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>
+                            
+                        </summary>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+        </encodingDesc>
+        <revisionDesc>
+            <change who="part:emfr" when="2026-11-20" status="draft">Further conversion of digital encoding to DHARMA encoding scheme according to EGD (Encoding Guide for Diplomatic Editions)</change>
+            <change who="part:mime" when="2026-09-29" status="draft">Conversion of digital encoding to DHARMA encoding scheme according to EGD (Encoding Guide for Diplomatic Editions)</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+        <body>
+            
+            <div type="edition" xml:lang="san-Latn" rendition="class:grantha maturity:vernacular">
+                
+                <p>
+                    <lb n="1"/>svasti śrī <supplied reason="undefined"><g ref="sym:doubleBar" type="punctuation">.</g></supplied> cūḍāsiddhasuvarṇapatmasaruciḥ kṣmāpāla <gap reason="lost" quantity="11" unit="character"/> māṇikkāta<unclear>pa</unclear>bhā<unclear>su</unclear>rasya makuṭasyābhya <gap reason="lost" quantity="5" unit="character"/> ndhadivāni <gap reason="lost" quantity="2" unit="character"/> āmīśvaramāvasanniva kalārūpā <gap reason="lost" quantity="2" unit="character"/> śyate <supplied reason="undefined"><g ref="sym:doubleBar" type="punctuation">.</g></supplied>
+                    <lb n="2"/>nṛpatapa<hi rend="check">na</hi>narendreṇaiṣa dattāndadhāno guṇasa<unclear>muda</unclear>yadhāmnā goḷakāṁsa <gap reason="lost" quantity="10" unit="character"/> ñcirvveṇukāntāranāthaḥ pariṇata Iva bhū<unclear>ya</unclear>ḥ pāvakastaṁbhamūrttyāM <supplied reason="undefined"><g ref="sym:doubleBar" type="punctuation">.</g></supplied> maṇiśatamahaścitrandeva<unclear>sya v</unclear>eṇuva
+                    <lb n="3" break="no"/>neśiturvvyathita kanakaiḥ puṣpādhārannarendradivākaraḥ <supplied reason="undefined"><g ref="sym:bar" type="punctuation">.</g></supplied> <unclear>pu</unclear>rajayadaśādṛpyattaTbāhuva <gap reason="lost" quantity="4" unit="character"/> ścaka <gap reason="lost" quantity="3" unit="character"/> dhā viḍaṁbanalaṁpaṭaM <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> ślāghyānyupānayata sundarapāṇḍyadevo veṇūtbhavāya maṇa<unclear>y</unclear>e <unclear>ma</unclear>ṇibhūṣa
+                    <lb n="4" break="no"/>ṇāni <supplied reason="undefined"><g ref="sym:bar" type="punctuation">.</g></supplied> yairāhatadyuti phaṇāmaṇijālamāsīdālekhyaratnanibhamābharaṇoragā<unclear>ṇāM</unclear> <supplied reason="undefined"><g ref="sym:doubleBar" type="punctuation">.</g></supplied> <gap reason="lost" quantity="3" unit="character"/> <unclear>veṇuva</unclear>nāśra<unclear>ya</unclear>ḥ pṛthuśilāpaṭṭairnnavaiḥ kalpitaḥ prāptassu<unclear>nda</unclear>rapāṇḍyabhūmipatinā sthairyyottarammaṇḍapaM <g ref="sym:doubleBar" type="punctuation">.</g> kā
+                    <lb n="5" break="no"/>manninda<unclear>ti</unclear> kauṇapādhipabhujakrīḍābhṛśonmūlanasrastaprastarasandhibandhaśithila <gap reason="lost" quantity="5" unit="character"/> sthitiM <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> ĒtaTsundarapāṇḍyadevanṛpatiḥ khaṇḍenducūḍāmaṇeścakre veṇuvanāspade <gap reason="lost" quantity="1" unit="character"/> girivrīḍā
+                    <lb n="6" break="no"/><gap reason="lost" quantity="5" unit="character"/> puraM <g ref="sym:doubleBar" type="punctuation">.</g> manda<unclear>spanda</unclear>vatā taraṁgitajalā mandākinī<unclear>ghaṭṭa</unclear>nā dhatte yachchikharāgra <gap reason="lost" quantity="9" unit="character"/> M <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> sthāṇorvveṇuvaneśvarasya mahati <gap reason="lost" quantity="3" unit="character"/> kāra <gap reason="lost" quantity="9" unit="character"/> ssundarapāṇḍyadevanṛpa <gap reason="lost" quantity="2" unit="character"/> rvviṣṭaM baba
+                    <lb n="7" break="no"/>ndhopalaiḥ <supplied reason="undefined"><g ref="sym:bar" type="punctuation">.</g></supplied> svairaṁ yatra<g ref="sym:bar" type="punctuation">.</g>gatāgataṁ vidadhati <gap reason="lost" quantity="5" unit="character"/> samaM pāṇi <gap reason="lost" quantity="9" unit="character"/> <unclear>sañc</unclear>ārasaukhya<unclear>ñci</unclear>rāT <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> ĒtaM vrīhivṛtīśvarasya vidadhe vi<unclear>śvādhi</unclear>kaḥ kṣmāpatiḥ prākāraM paripanthipā
+                    <lb n="8" break="no"/>rtdhivapurīvaprāhṛtairaśmabhiḥ <supplied reason="undefined"><g ref="sym:bar" type="punctuation">.</g></supplied> dūrādanta<unclear>mudīrṇa</unclear>kāntunamayaśrīmaT <unclear>vimānottara</unclear> <gap reason="lost" quantity="7" unit="character"/> bhāvitāmaragiriM yaścakravāḷācalaM <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> yattaddarśayituṁ vilikhya niyatannālannarendrāryyaman· <unclear>chatra</unclear>tvena
+                    <lb n="9"/>vivartabhāji nikhile nakṣatravartmanyapi <g ref="sym:doubleBar" type="punctuation">.</g> ta<seg type="aksara"><seg type="component" subtype="body"><gap reason="lost" quantity="1" unit="component"/></seg>o</seg>ḥ staMbhavijṛmbhi tanta <gap reason="lost" quantity="3" unit="character"/> āraMbhaḥ vi <gap reason="lost" quantity="4" unit="character"/> raiḥ kāntunyaḥ kathayanti karṇṇagahabhīkarṇṇojjhitāḥ patrikāḥ <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> bhagne sundarapāṇḍyadeva bhavatā durggottare
+                    <lb n="10"/>kāṭhake tannārī nayanāMbubhissaridabhūT dhautāṁjanaśyāmaḷaiḥ <g ref="sym:doubleBar" type="punctuation">.</g> yaṁ <gap reason="lost" quantity="2" unit="character"/> sarggavaśena <gap reason="lost" quantity="3" unit="character"/> rmmanirmmāthinī kāḷin<hi rend="check">dī</hi>sahavāhinīva bhavati tvaTkīrttibhāgīrathī <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> sannaddhe naradeva bhāsvati raṇatrāsadrutaṁ kāka
+                    <lb n="11" break="no"/>tiṁ rājadrohabhayena gotragirayaḥ kuñjeṣu gū<unclear>ḍhāṁ</unclear> sthitiM <g ref="sym:doubleBar" type="punctuation">.</g> durvvārodaya <gap reason="lost" quantity="10" unit="character"/> dantaḥ purastraiṇākrandavijṛMbhitapritiravavyājādivācakṣate <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> yenābhūnmadhurāpaterjalanidhirjvālāmu
+                    <lb n="12" break="no"/>khairmmārggaṇairuTsāryyakṣayamātmavāsavi <gap reason="lost" quantity="12" unit="character"/> dayavadhūnetrāntaniṣyandibhistaṁ saṁvaddhya jagattrayīvijayinā jigye tvayā bhārggavaḥ <g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> śubhamastu <g ref="sym:doubleBar" type="punctuation">.</g> <g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> <g ref="sym:doubleBar" type="punctuation">.</g> <g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> <g ref="sym:doubleBar" type="punctuation">.</g> <g ref="sym:tam-pillaiyarCuli" type="punctuation">.</g> <g ref="sym:doubleBar" type="punctuation">.</g> 
+                </p>
+                
+            </div>
+            
+            <div type="apparatus">
+                
+            </div>
+            
+            <div type="commentary">
+                
+            </div>
+            
+            <div type="bibliography">
+                
+                <p>Digital edition of SII 5.407 by <bibl><ptr target="bib:KrishnaSastri1925_01"/></bibl> converted to DHARMA conventions by Emmanuel Francis.</p>
+                
+                <listBibl type="primary">
+                    
+                    <bibl n="SII">
+                        <ptr target="bib:KrishnaSastri1925_01"/>
+                        <citedRange unit="page">135</citedRange>
+                        <citedRange unit="item">407</citedRange>
+                    </bibl>
+                    
+                </listBibl>
+                
+                <listBibl type="secondary">
+                    
+                    <bibl/>
+                    
+                </listBibl>
+                
+            </div>
+            
+        </body>
+    </text>
+</TEI>
